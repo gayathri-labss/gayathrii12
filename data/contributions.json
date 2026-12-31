@@ -1,17 +1,17 @@
 {
   "username": "gayathri-labss",
-  "generated_at": "2026-12-30T14:30:21Z",
+  "generated_at": "2026-12-31T14:42:38Z",
   "range": {
-    "start": "2025-12-31",
-    "end": "2026-12-30"
+    "start": "2026-01-01",
+    "end": "2026-12-31"
   },
-  "total_contributions": 898,
-  "active_days": 142,
+  "total_contributions": 899,
+  "active_days": 143,
   "avg_per_active_day": 6.3,
   "current_streak": {
-    "length": 15,
+    "length": 16,
     "start": "2026-12-15",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "longest_streak": {
     "length": 113,
@@ -23,10 +23,6 @@
     "count": 121
   },
   "monthly": [
-    {
-      "month": "2025-12",
-      "total": 0
-    },
     {
       "month": "2026-01",
       "total": 0
@@ -73,14 +69,10 @@
     },
     {
       "month": "2026-12",
-      "total": 28
+      "total": 29
     }
   ],
   "days": [
-    {
-      "date": "2025-12-31",
-      "count": 0
-    },
     {
       "date": "2026-01-01",
       "count": 0
@@ -1535,6 +1527,10 @@
     },
     {
       "date": "2026-12-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-31",
       "count": 0
     }
   ]
